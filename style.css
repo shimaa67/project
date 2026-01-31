@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Tajawal, sans-serif;
+}
+
+.hero {
+  height: 100vh;
+  background: url("https://cdn.alghad.tv/2025-01/34i00i1h1k90tkupn.jpg") center/cover;
+  color: white;
+}
+
+.overlay {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.4);
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+}
+
+.line {
+  width: 60px;
+  height: 3px;
+  background: #0d6efd;
+  margin: 10px auto;
+}
+
+.card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(13,110,253,0.1);
+}
